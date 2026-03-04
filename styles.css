@@ -85,6 +85,9 @@
         background-color: #ffffff;
         border-bottom: 1px solid #e1e3e8;
         padding: 16px 0;
+        position: relative;
+        z-index: 30;
+        transition: box-shadow 0.3s ease, background-color 0.3s ease;
     }
 
     .header-content {
@@ -95,6 +98,16 @@
         margin: 0 auto;
         padding: 0 100px;
         position: relative;
+    }
+
+    .header--sticky {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 50;
+        background-color: #ffffff;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
     }
 
     .logo {
@@ -340,6 +353,15 @@
         border-radius: 24px;
         padding: 260px 20px;
         box-shadow: 0px 20px 40px rgba(88, 92, 95, 0.2);
+        overflow: hidden;
+        cursor: zoom-in;
+        transition: background-size 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .main-image-container.zoomed {
+        background-size: 160%;
+        cursor: zoom-out;
+        box-shadow: 0px 24px 60px rgba(15, 23, 42, 0.35);
     }
 
     .gallery-controls {
